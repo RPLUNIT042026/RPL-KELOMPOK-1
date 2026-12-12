@@ -1,0 +1,90 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    background-color: #FFFDF7;
+    color: #0F172A;
+    font-family: 'Plus Jakarta Sans', Inter, system-ui, sans-serif;
+  }
+  h1, h2, h3, h4 {
+    font-weight: 800;
+    letter-spacing: -0.02em;
+  }
+}
+
+@layer components {
+  .neo-border {
+    border: 2px solid #0F172A;
+  }
+  .neo-border-3 {
+    border: 3px solid #0F172A;
+  }
+}
+
+/* GPU-friendly animations for rare/epic avatar frames & items */
+@keyframes spin-slow {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes sparkle-pulse {
+  0%, 100% {
+    opacity: 0.35;
+    transform: scale(0.8);
+  }
+  50% {
+    opacity: 1;
+    transform: scale(1.15);
+  }
+}
+
+@keyframes shimmer-slide {
+  0%, 100% {
+    transform: translateX(-28%) translateY(-8%) rotate(18deg);
+    opacity: 0.2;
+  }
+  50% {
+    transform: translateX(28%) translateY(8%) rotate(18deg);
+    opacity: 0.55;
+  }
+}
+
+.animate-spin-slow {
+  animation: spin-slow 9s linear infinite;
+  will-change: transform;
+}
+
+.animate-sparkle {
+  animation: sparkle-pulse 2.2s ease-in-out infinite;
+  will-change: transform, opacity;
+}
+
+.animate-shimmer {
+  animation: shimmer-slide 3.2s ease-in-out infinite;
+  will-change: transform, opacity;
+}
+
+/* Custom subtle scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #FFFDF7;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #CBD5E1;
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #94A3B8;
+}
