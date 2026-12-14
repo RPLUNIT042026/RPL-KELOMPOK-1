@@ -12,7 +12,9 @@
 ![JWT](https://img.shields.io/badge/Auth-JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white)
 
 > *"Software yang hebat lahir dari tim yang saling percaya dan terus membangun blok demi blok."*
+[![Live Demo](https://img.shields.io/badge/Live_Demo-Buka_Aplikasi-2ea44f?style=for-the-badge&logo=vercel&logoColor=white)](https://skillswap-vercel.vercel.app)
 
+> **🔗 Link Aplikasi:** [https://skillswap-vercel.vercel.app/](https://skillswap-vercel.vercel.app/)
 </div>
 
 ---
